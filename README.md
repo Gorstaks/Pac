@@ -18,6 +18,16 @@ Browser-side ad and tracker blocking: a proxy auto-config file, a userscript, an
 2. To use a local copy instead, edit the `AutoConfigURL` value to a `file:///` URL.
 3. To undo, delete the `AutoConfigURL` value under `HKCU\Software\Microsoft\Windows\CurrentVersion\Internet Settings`.
 
+**Importing PiHole domains into the PAC**
+
+```powershell
+..\PiHole\Pihole.ps1 -ExportDomains            # writes ..\PiHole\Domains-Lite.txt (add -Mode Full for Domains-Full.txt)
+.\Update-Pac.ps1                               # copies the list into BlockAds.pac
+.\Update-Pac.ps1 -DomainList ..\PiHole\Domains-Full.txt
+```
+
+`Update-Pac.ps1` rewrites the block between `// BEGIN PIHOLE DOMAINS` and `// END PIHOLE DOMAINS`. The generated code is ES3 only. Listed domains and their subdomains are blocked.
+
 **Userscript**
 
 Install a userscript manager and open `GSecurity.user.js` in it.
