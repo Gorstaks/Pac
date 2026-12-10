@@ -1,0 +1,7 @@
+Windows Registry Editor Version 5.00
+
+; Points Windows (and Chrome/Edge, which follow the system proxy settings) at the Lite PAC.
+; BlockAds.pac (Full) is larger than the 1 MB limit Chrome and Edge enforce on PAC files.
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings]
+"AutoConfigURL"="https://raw.githubusercontent.com/Gorstaks/Pac/refs/heads/main/BlockAdsLite.pac"
+
