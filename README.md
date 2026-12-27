@@ -1,6 +1,8 @@
-# Pac
+# Browser filtering with PAC files
 
-Browser-side ad and tracker blocking: proxy auto-config files, a userscript, and registry files that apply the PAC.
+These files tell a compatible browser how to route selected requests. The collection also includes a userscript and Windows registry settings. Start with the Lite list if you use Chrome or Edge.
+
+A PAC file affects only software that honors its proxy configuration. It can break a site, miss a tracker or conflict with a work proxy. Save your existing proxy URL before applying the registry changes so you can restore it later.
 
 ## Contents
 
@@ -46,3 +48,9 @@ Install a userscript manager and open `GSecurity.user.js` in it.
 ## License
 
 The userscript is MIT licensed (see its header).
+
+## Legal disclaimer
+
+Filtering and proxy rules can break websites, redirect traffic or miss unwanted requests. Review the rules and keep a copy of the previous network configuration.
+
+This project is provided as is. To the extent permitted by law, the authors and contributors disclaim warranties and liability for harm arising from its use. This notice does not change any applicable license or limit rights that the law protects.
